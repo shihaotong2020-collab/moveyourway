@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Move Your Way</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Move Your Way home">
+      <span class="brand-mark">MYW</span>
+      <span>Move Your Way</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="moves.html">Pick a Move</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div>
+        <div class="track track-one"></div>
+        <div class="track track-two"></div>
+        <div class="court"></div>
+        <div class="goal"></div>
+        <div class="ball ball-basketball"></div>
+        <div class="ball ball-soccer"></div>
+        <div class="runner runner-one">
+          <span class="head"></span>
+          <span class="body"></span>
+          <span class="arm arm-left"></span>
+          <span class="arm arm-right"></span>
+          <span class="leg leg-left"></span>
+          <span class="leg leg-right"></span>
+        </div>
+        <div class="runner runner-two">
+          <span class="head"></span>
+          <span class="body"></span>
+          <span class="arm arm-left"></span>
+          <span class="arm arm-right"></span>
+          <span class="leg leg-left"></span>
+          <span class="leg leg-right"></span>
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <p class="eyebrow">For kids who think sports are not their thing yet</p>
+        <h1 id="hero-title">Move Your Way</h1>
+        <p class="hero-text">
+          Sports do not have to start with being the best. They can start with one shot,
+          one lap, one dance break, one game outside, or one reason to put the iPad down.
+        </p>
+        <div class="hero-actions">
+          <a class="primary-button" href="moves.html">Find an easy move</a>
+          <button class="secondary-button" type="button" id="quoteButton">Give me a reason</button>
+        </div>
+        <blockquote class="quote-card" id="quoteText">
+          "You do not need to be sporty to start. You just need one move."
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="beliefs" aria-label="Reasons to move">
+      <article>
+        <span>01</span>
+        <h2>Start Small</h2>
+        <p>Five minutes counts. One pass counts. Trying counts.</p>
+      </article>
+      <article>
+        <span>02</span>
+        <h2>Make It Yours</h2>
+        <p>Pick something that feels fun, not something that feels like homework.</p>
+      </article>
+      <article>
+        <span>03</span>
+        <h2>Touch Grass</h2>
+        <p>Fresh air, friends, and movement can reset your whole mood.</p>
+      </article>
+    </section>
+
+    <section class="quick-start" aria-labelledby="quick-title">
+      <div>
+        <p class="eyebrow">No tryouts. No pressure.</p>
+        <h2 id="quick-title">There is a move for every mood.</h2>
+      </div>
+      <a class="primary-button compact" href="moves.html">Pick Your Own Move</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Movement is for everyone. Start easy, stay curious, and go outside when you can.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

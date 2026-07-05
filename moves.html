@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pick Your Own Move | Move Your Way</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Move Your Way home">
+      <span class="brand-mark">MYW</span>
+      <span>Move Your Way</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="moves.html" aria-current="page">Pick a Move</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="moves-hero" aria-labelledby="moves-title">
+      <div>
+        <p class="eyebrow">Pick Your Own Move</p>
+        <h1 id="moves-title">Choose one tiny win and start there.</h1>
+        <p>
+          Tap a category, find something that looks possible, and try it for ten minutes.
+          Easy is allowed. Fun is the point.
+        </p>
+        <blockquote class="hype-quote">
+          "Your first move does not have to be perfect. It just has to be yours. Get up, try it, and let your body remember it is built to move."
+        </blockquote>
+      </div>
+      <button class="primary-button" type="button" id="randomMove">Surprise me</button>
+    </section>
+
+    <section class="tools" aria-label="Move filters">
+      <div class="filter-group" role="group" aria-label="Filter activities">
+        <button class="filter-button active" type="button" data-filter="all">All</button>
+        <button class="filter-button" type="button" data-filter="team">Team Sports</button>
+        <button class="filter-button" type="button" data-filter="easy">Easy Anywhere</button>
+        <button class="filter-button" type="button" data-filter="practice">Practice Skills</button>
+        <button class="filter-button" type="button" data-filter="inside">Inside Moves</button>
+      </div>
+      <p class="counter" id="moveCounter">36 moves loaded</p>
+    </section>
+
+    <section class="challenge-strip" aria-label="Today's simple challenge">
+      <span>Today:</span>
+      <p id="dailyChallenge">Do one move for 10 minutes, then drink water.</p>
+      <button class="secondary-button compact" type="button" id="newChallenge">New challenge</button>
+    </section>
+
+    <section class="move-grid" id="moveGrid" aria-live="polite"></section>
+  </main>
+
+  <div class="modal-backdrop" id="moveModal" hidden>
+    <section class="move-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" id="closeModal" aria-label="Close move details">X</button>
+      <div class="modal-icon" id="modalIcon" aria-hidden="true"></div>
+      <p class="modal-category" id="modalCategory"></p>
+      <h2 id="modalTitle"></h2>
+      <p id="modalDescription"></p>
+      <div class="modal-section">
+        <h3>How to try it</h3>
+        <p id="modalHow"></p>
+      </div>
+      <div class="modal-section">
+        <h3>Do not do it wrong</h3>
+        <ul id="modalTips"></ul>
+      </div>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <p>Pick something easy enough to begin. Confidence usually shows up after you start.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
